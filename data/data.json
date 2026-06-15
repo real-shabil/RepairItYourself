@@ -2,7 +2,7 @@
 	"categories": [
 		{
 			"id": "cctv",
-			"iconName": "camera",
+			"iconName": "cctv",
 			"filename": "category-cctv.png",
 			"name": {
 				"en": "CCTV",
@@ -11,7 +11,7 @@
 			"problems": [
 				{
 					"id": 1,
-					"iconName": "video",
+					"iconName": "videoOff",
 					"img": "images/cctv-power-and-bnc-guide.png",
 					"issue": {
 						"en": "No Video Signal",
@@ -24,7 +24,7 @@
 				},
 				{
 					"id": 2,
-					"iconName": "search",
+					"iconName": "imageOff",
 					"img": "images/cctv-blurry-image.png",
 					"issue": {
 						"en": "Blurry Image",
@@ -48,7 +48,7 @@
 			"problems": [
 				{
 					"id": 1,
-					"iconName": "hand",
+					"iconName": "pointerOff",
 					"img": "images/attendance-fingerprint-not-reading.png",
 					"issue": {
 						"en": "Fingerprint Not Reading",
@@ -61,7 +61,7 @@
 				},
 				{
 					"id": 2,
-					"iconName": "power",
+					"iconName": "powerOff",
 					"img": "images/attendance-device-not-powering-on.png",
 					"issue": {
 						"en": "Device Not Powering On",
@@ -85,7 +85,7 @@
 			"problems": [
 				{
 					"id": 1,
-					"iconName": "globe",
+					"iconName": "globeOff",
 					"img": "images/router-no-internet.png",
 					"issue": {
 						"en": "No Internet Access",
@@ -98,7 +98,7 @@
 				},
 				{
 					"id": 2,
-					"iconName": "signal",
+					"iconName": "radioOff",
 					"img": "images/router-weak-signal.png",
 					"issue": {
 						"en": "Weak Signal",
