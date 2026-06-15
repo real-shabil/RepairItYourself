@@ -1,0 +1,115 @@
+{
+	"categories": [
+		{
+			"id": "cctv",
+			"iconName": "camera",
+			"filename": "category-cctv.png",
+			"name": {
+				"en": "CCTV",
+				"ar": "كاميرا مراقبة"
+			},
+			"problems": [
+				{
+					"id": 1,
+					"iconName": "video",
+					"img": "images/cctv-power-and-bnc-guide.png",
+					"issue": {
+						"en": "No Video Signal",
+						"ar": "لا يوجد إشارة فيديو"
+					},
+					"solution": {
+						"en": "Check power supply connection and ensure BNC cable is locked in tightly.",
+						"ar": "تحقق من مصدر الطاقة وتأكد من توصيل كابل BNC بإحكام."
+					}
+				},
+				{
+					"id": 2,
+					"iconName": "search",
+					"img": "images/cctv-blurry-image.png",
+					"issue": {
+						"en": "Blurry Image",
+						"ar": "صورة غير واضحة"
+					},
+					"solution": {
+						"en": "Clean the lens gently with a microfiber cloth; adjust focus ring if manual.",
+						"ar": "نظف العدسة بلطف بقطعة قماش من الألياف الدقيقة؛ اضبط حلقة التركيز إذا كانت يدوية"
+					}
+				}
+			]
+		},
+		{
+			"id": "attendance",
+			"iconName": "fingerprint",
+			"filename": "category-attendance.png",
+			"name": {
+				"en": "Attendance Machine",
+				"ar": "جهاز الحضور والانصراف"
+			},
+			"problems": [
+				{
+					"id": 1,
+					"iconName": "hand",
+					"img": "images/attendance-fingerprint-not-reading.png",
+					"issue": {
+						"en": "Fingerprint Not Reading",
+						"ar": "البصمة لا تعمل"
+					},
+					"solution": {
+						"en": "Clean the sensor glass; ensure your finger is clean, dry, and pressed firmly.",
+						"ar": "نظف زجاج المستشعر؛ تأكد من أن إصبعك نظيف وجاف ومضغوط بقوة."
+					}
+				},
+				{
+					"id": 2,
+					"iconName": "power",
+					"img": "images/attendance-device-not-powering-on.png",
+					"issue": {
+						"en": "Device Not Powering On",
+						"ar": "الجهاز لا يعمل"
+					},
+					"solution": {
+						"en": "Check if the power adapter is plugged in and the wall socket is active.",
+						"ar": "تحقق مما إذا كان محول الطاقة متصلاً وما إذا كان مقبس الحائط يعمل."
+					}
+				}
+			]
+		},
+		{
+			"id": "router",
+			"iconName": "wifi",
+			"filename": "category-router.png",
+			"name": {
+				"en": "Wi-Fi Router",
+				"ar": "راوتر الواي فاي"
+			},
+			"problems": [
+				{
+					"id": 1,
+					"iconName": "globe",
+					"img": "images/router-no-internet.png",
+					"issue": {
+						"en": "No Internet Access",
+						"ar": "لا يوجد اتصال بالإنترنت"
+					},
+					"solution": {
+						"en": "Unplug power, wait 30 seconds, then plug back in to restart the router.",
+						"ar": "افصل الطاقة، انتظر 30 ثانية، ثم أعد التوصيل لإعادة تشغيل الراوتر."
+					}
+				},
+				{
+					"id": 2,
+					"iconName": "signal",
+					"img": "images/router-weak-signal.png",
+					"issue": {
+						"en": "Weak Signal",
+						"ar": "إشارة ضعيفة"
+					},
+					"solution": {
+						"en": "Ensure the router is in an open area, away from thick walls and metal objects.",
+						"ar": "تأكد من وجود الراوتر في مكان مفتوح، بعيداً عن الجدران السميكة والأجسام المعدنية."
+					}
+				}
+			]
+		}
+	]
+}

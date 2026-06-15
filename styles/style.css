@@ -1,0 +1,110 @@
+:root {
+    --primary: #4f46e5;
+    --bg: #f9fafb;
+    --card-bg: #ffffff;
+    --text: #1f2937;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+    background-color: var(--bg);
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: var(--text);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    margin-top: 60px;
+}
+
+/* --- Layout Containers --- */
+#lang-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+}
+
+#nav-container {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 40px auto 0 auto;
+}
+
+/* --- Buttons --- */
+/* Base button style for nav/lang */
+.lang-toggle-btn, .nav-btn-left, .nav-btn-right {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: all 0.2s;
+}
+
+.lang-toggle-btn:hover, .nav-btn-left:hover, .nav-btn-right:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* Main Grid Cards */
+.button {
+    aspect-ratio: 1 / 1;
+    background: var(--card-bg);
+    border: none;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.button svg {
+    width: 48px;
+    height: 48px;
+    stroke: var(--primary);
+    margin-bottom: 12px;
+}
+
+.button span {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+/* --- RTL Support --- */
+[dir="rtl"] #lang-container {
+    left: auto;
+    right: 20px;
+}
+
+[dir="rtl"] #nav-container {
+    left: 20px;
+    right: 20px; /* Stays centered between fixed points */
+}
